@@ -82,6 +82,12 @@ elif s>2: exp="SOXX>+2%：科创大概率高开（历史76%），但开盘后均
 elif s<-2: exp="SOXX<-2%：科创大概率低开（历史86%），开盘后均值+0.37%，低开翻绿是低吸机会"
 else: exp="SOXX在±2%内：对开盘影响小"
 out["open_expectation"]=exp
+# 2a' 美股最新一笔（含盘后/夜盘），只作参考，不改上面③级规则用的日K收盘信号
+try:
+    import sys; sys.path.insert(0,"scripts"); import usquote
+    out["us_latest"]={k:usquote.latest(k,a) for k,a in usquote.US_NIGHT.items()}
+    out["us_latest_note"]=usquote.NOTE
+except Exception as e: out["us_latest"]={"err":repr(e)[:120]}
 
 # 2b 韩国开盘（KOSPI 北京08:00开盘，早于A股1.5小时）。回测2024-03~2026-11（N≈640）：韩开盘跳空与A股开盘跳空相关约0.5，
 # 扣掉美股后仍约0.44，美股休市日约0.66~0.70；与A股开盘后（收/开）相关≈0。韩高开≥1%：A股高开约83%，科创50开盘后均-0.30%；
@@ -119,7 +125,7 @@ out["predictions_open"]=[x for x in json.load(open("data/predictions.json",encod
 json.dump(out,open(f"data/premarket/{today}.json","w"),ensure_ascii=False,indent=1)
 L=[f"# 盘前冻结 {today}（北京 {bj.strftime('%H:%M')} 冻结，依据 {pd} 收盘）","",
    f"闸门：{gate['闸门结论']}。站上20日线的指数：{'、'.join(above20) or '无'}；炸板率{gate['炸板率%']}%；成交{gate['成交亿']}亿（20cm条件{gate['20cm条件(他原话:需2万亿)']}）；融资连续净流出{neg}天。",
-   "隔夜美股："+"，".join(f"{k} {v.get('chg%','?')}%" for k,v in us.items())+f"（{out.get('us_date_note','日期未知')}）。{exp}",f"韩国开盘：{kexp}（当前{kos.get('now%','?')}%，{kos.get('time','')}）","","ETF梯子（碰到买价按买价成交，同日+2%卖）："]
+   "隔夜美股："+"，".join(f"{k} {v.get('chg%','?')}%" for k,v in us.items())+f"（{out.get('us_date_note','日期未知')}）。{exp}","美股最新一笔（参考，非规则输入）："+"，".join(f"{k} {v.get('pct','?')}%@{v.get('time','')}" for k,v in out.get("us_latest",{}).items() if isinstance(v,dict))+f"（{out.get('us_latest_note','')}）",f"韩国开盘：{kexp}（当前{kos.get('now%','?')}%，{kos.get('time','')}）","","ETF梯子（碰到买价按买价成交，同日+2%卖）："]
 for s_,x in lad.items(): L.append(f"- {x['name']}：前收{x['prev_close']}，5日线{x['ma5']}，买价 "+"、".join(f"{p}×{n}" for p,n in x['buy_levels']))
 L+=["","他点名的票（观察期内）："]+[f"- {x['name']} {x['symbol']}：{x['said']}｜判据：{x['check']}｜到期{x['due'] or '无'}" for x in out["mentions_open"]]
 L+=["","进行中的预测："]+[f"- {x.get('id')}（{x.get('by') or x.get('who','')}）{x.get('claim','')}｜到期{x.get('due') or '无'}｜{x.get('backtest') or x.get('basis','')}" for x in out["predictions_open"]]

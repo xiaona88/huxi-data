@@ -45,6 +45,11 @@ for n,s in BROAD.items():
 alarm=[n for n,r in out["broad_vol"].items() if r["projected"]>=2.5]
 out["broad_alarm"]=alarm
 if alarm: out["notes"].append("宽基放量报警（折算全天≥2.5倍）："+"、".join(alarm)+" → 用户12-02条件C2可能成立，收盘再确认")
+# 美股夜盘（12-06起，北京10:00~17:00有成交）：英伟达、纳指100、半导体ETF最新一笔，只作参考
+try:
+    import sys; sys.path.insert(0,"scripts"); import usquote
+    out["us_night"]={k:usquote.latest(k,a) for k,a in usquote.US_NIGHT.items()}
+except Exception as e: out["us_night"]={"err":repr(e)[:100]}
 # 涨停池
 try:
     D=day.replace("-","")
@@ -76,6 +81,7 @@ L=[f"# 盘中扫描 {day} {out['time']}（北京）",""]
 L.append("指数："+"；".join(f"{n} {q[s[2:]]['pct']:+.2f}%" for n,s in IDX.items() if s[2:] in q)+(f"；韩国 {q['KOSPI']['pct']:+.2f}%" if "KOSPI" in q else ""))
 L.append("ETF："+"；".join(f"{n} {q[s[2:]]['pct']:+.2f}%" for n,s in ETF.items() if s[2:] in q))
 if out["broad_vol"]: L.append("宽基量比（已成交/折算全天）："+"；".join(f"{n} {r['so_far']}/{r['projected']}" for n,r in out["broad_vol"].items())+("  报警："+"、".join(out["broad_alarm"]) if out["broad_alarm"] else "  无报警"))
+if out.get("us_night"): L.append("美股最新（夜盘/参考）："+"；".join(f"{k} {v.get('pct','?')}%@{v.get('time','')}" for k,v in out["us_night"].items() if isinstance(v,dict)))
 if out["zt"]: L.append(f"涨停{out['zt']['zt']} 炸板{out['zt']['zb']}；扎堆："+"、".join(f"{a}{b}" for a,b in out['zt']['by_ind']))
 for r in out["holdings"]: L.append(f"持仓 {r['name']} 成本{r['cost']} 现{r['price']} {r['pnl%']:+.1f}%"+(f" 离止盈{r['离止盈%']:+.1f}%" if '离止盈%' in r else "")+(f" 离离场线{r['离离场线%']:+.1f}%" if '离离场线%' in r else "（无离场线）"))
 L+=out["notes"]
