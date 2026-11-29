@@ -1,0 +1,14 @@
+date,horizon,call,result_vs_ew
+2026-09-11,next_open,down,ok
+2026-09-11,next_day,down,miss
+2026-09-14,next_day,down,ok
+2026-10-12,next_day_electronics,down,miss
+2026-10-15,next_day,down,miss
+2026-10-20,next_day_defensive,outperform,miss
+2026-10-20,next_day_media,outperform,ok
+2026-10-27,5d,down,ok
+2026-10-28,next_day,down,ok
+2026-11-04,5d,up,ok
+2026-11-17,5d,down,ok
+2026-11-19,next_day,down,ok
+2026-11-24,next_day,down,ok
