@@ -6,7 +6,7 @@ now=datetime.datetime.now(BJ); day=now.strftime("%Y-%m-%d"); hm=now.strftime("%H
 def get(u,ref,enc="gbk"):
     return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0","Referer":ref}),timeout=30).read().decode(enc,"ignore")
 IDX={"上证":"sh000001","沪深300":"sh000300","创业板指":"sz399006","科创50":"sh000688"}
-ETF={"科创50ETF":"sh588000","科创半导体588170":"sh588170","创业板ETF":"sz159915","沪深300ETF":"sh510300","上证50ETF":"sh510050","通信515880":"sh515880","中证500ETF":"sh510500"}
+ETF={"科创50ETF":"sh588000","科创半导体588170":"sh588170","创业板ETF":"sz159915","沪深300ETF":"sh510300","上证50ETF":"sh510050","通信515880":"sh515880","中证500ETF":"sh510500","588020":"sh588020","机器人562500":"sh562500"}
 H=[x for x in json.load(open("data/user_holdings.json"))["holdings"] if "sold" not in x]
 syms=list(IDX.values())+list(ETF.values())+[x["symbol"] for x in H]+["b_KOSPI"]
 out={"date":day,"time":now.strftime("%H:%M"),"quotes":{},"holdings":[],"zt":{},"notes":[]}
