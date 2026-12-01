@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-01",
+ "gate": {
+  "全A等权5日%": 5.38,
+  "通过": true
+ },
+ "picks": [
+  {
+   "symbol": "sh600651",
+   "name": "飞乐音响",
+   "ind": "仪器仪表",
+   "close": 4.35,
+   "limit_buy": 4.35,
+   "stop": 4.273,
+   "lastzt": 4.36,
+   "ind_rank5": 0.98
+  },
+  {
+   "symbol": "sz002249",
+   "name": "大洋电机",
+   "ind": "电器行业",
+   "close": 6.61,
+   "limit_buy": 6.61,
+   "stop": 6.399,
+   "lastzt": 6.53,
+   "ind_rank5": 0.89
+  },
+  {
+   "symbol": "sz002639",
+   "name": "雪人集团",
+   "ind": "机械行业",
+   "close": 12.5,
+   "limit_buy": 12.5,
+   "stop": 12.368,
+   "lastzt": 12.62,
+   "ind_rank5": 0.87
+  }
+ ],
+ "candidates_n": 18,
+ "candidates": [
+  {
+   "symbol": "sh600651",
+   "name": "飞乐音响",
+   "ind": "仪器仪表",
+   "close": 4.35,
+   "limit_buy": 4.35,
+   "stop": 4.273,
+   "lastzt": 4.36,
+   "ind_rank5": 0.98
+  },
+  {
+   "symbol": "sz002249",
+   "name": "大洋电机",
+   "ind": "电器行业",
+   "close": 6.61,
+   "limit_buy": 6.61,
+   "stop": 6.399,
+   "lastzt": 6.53,
+   "ind_rank5": 0.89
+  },
+  {
+   "symbol": "sz002639",
+   "name": "雪人集团",
+   "ind": "机械行业",
+   "close": 12.5,
+   "limit_buy": 12.5,
+   "stop": 12.368,
+   "lastzt": 12.62,
+   "ind_rank5": 0.87
+  },
+  {
+   "symbol": "sh600960",
+   "name": "渤海汽车",
+   "ind": "汽车制造",
+   "close": 4.11,
+   "limit_buy": 4.11,
+   "stop": 4.018,
+   "lastzt": 4.1,
+   "ind_rank5": 0.67
+  },
+  {
+   "symbol": "sh600963",
+   "name": "岳阳林纸",
+   "ind": "造纸行业",
+   "close": 3.56,
+   "limit_buy": 3.56,
+   "stop": 3.42,
+   "lastzt": 3.49,
+   "ind_rank5": 0.6
+  },
+  {
+   "symbol": "sh603030",
+   "name": "全筑股份",
+   "ind": "建筑建材",
+   "close": 3.48,
+   "limit_buy": 3.48,
+   "stop": 3.097,
+   "lastzt": 3.16,
+   "ind_rank5": 0.44
+  },
+  {
+   "symbol": "sh600189",
+   "name": "泉阳泉",
+   "ind": "农林牧渔",
+   "close": 8.95,
+   "limit_buy": 8.95,
+   "stop": 8.693,
+   "lastzt": 8.87,
+   "ind_rank5": 0.31
+  },
+  {
+   "symbol": "sh600180",
+   "name": "*ST瑞茂",
+   "ind": "交通运输",
+   "close": 0.81,
+   "limit_buy": 0.81,
+   "stop": 0.725,
+   "lastzt": 0.74,
+   "ind_rank5": 0.18
+  },
+  {
+   "symbol": "sz002614",
+   "name": "奥佳华",
+   "ind": "医疗器械",
+   "close": 6.16,
+   "limit_buy": 6.16,
+   "stop": 6.007,
+   "lastzt": 6.13,
+   "ind_rank5": 0.11
+  },
+  {
+   "symbol": "sh601900",
+   "name": "南方传媒",
+   "ind": "",
+   "close": 14.4,
+   "limit_buy": 14.4,
+   "stop": 13.994,
+   "lastzt": 14.28,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603048",
+   "name": "浙江黎明",
+   "ind": "",
+   "close": 18.98,
+   "limit_buy": 18.98,
+   "stop": 18.542,
+   "lastzt": 18.92,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605378",
+   "name": "野马电池",
+   "ind": "",
+   "close": 16.25,
+   "limit_buy": 16.25,
+   "stop": 15.21,
+   "lastzt": 15.52,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688686",
+   "name": "奥普特",
+   "ind": "",
+   "close": 156.28,
+   "limit_buy": 156.28,
+   "stop": 150.136,
+   "lastzt": 153.2,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz000975",
+   "name": "山金国际",
+   "ind": "",
+   "close": 23.43,
+   "limit_buy": 23.43,
+   "stop": 22.618,
+   "lastzt": 23.08,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001225",
+   "name": "和泰机电",
+   "ind": "",
+   "close": 27.67,
+   "limit_buy": 27.67,
+   "stop": 26.685,
+   "lastzt": 27.23,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001226",
+   "name": "拓山重工",
+   "ind": "",
+   "close": 42.02,
+   "limit_buy": 42.02,
+   "stop": 40.974,
+   "lastzt": 41.81,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002819",
+   "name": "东方中科",
+   "ind": "",
+   "close": 17.71,
+   "limit_buy": 17.71,
+   "stop": 17.032,
+   "lastzt": 17.38,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002949",
+   "name": "华阳国际",
+   "ind": "",
+   "close": 10.44,
+   "limit_buy": 10.44,
+   "stop": 10.329,
+   "lastzt": 10.54,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}
