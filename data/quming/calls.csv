@@ -56,3 +56,13 @@ date,time_bj,symbol,type,conf
 2026-11-26,09:45,sz300940,sell_or_bear,high
 2026-11-26,10:18,sh600988,buy,high
 2026-11-26,14:00,sz301052,buy,high
+2026-11-30,10:30,sh600691,watch,medium
+2026-11-30,13:32,sz300940,watch,high
+2026-11-30,13:37,sz002122,watch,high
+2026-11-30,13:46,sz301052,sell_or_bear,high
+2026-11-30,13:43,sz002242,sell_or_bear,medium
+2026-12-01,10:03,sz000711,watch,high
+2026-12-01,10:06,sh603078,watch,high
+2026-12-01,10:39,sh603324,sell_or_bear,high
+2026-12-01,11:23,sz300189,watch,high
+2026-12-01,14:42,sz000823,watch,high
