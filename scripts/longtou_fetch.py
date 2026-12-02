@@ -25,4 +25,5 @@ for k, s in idx.items():
             out["data"][k] = {"src": "sina", "cols": ["day", "open", "close", "high", "low", "vol", "amount"], "rows": rows}
         except Exception as e2:
             out["err"][k] += " | sina:" + repr(e2)
+import os; os.makedirs("data/longtou", exist_ok=True)
 json.dump(out, open("data/longtou/index_daily.json", "w"), ensure_ascii=False)
