@@ -9,7 +9,7 @@ out = {"at": datetime.datetime.utcnow().isoformat(), "data": {}, "err": {}}
 for k, s in idx.items():
     try:
         u = ("https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=%s&fields1=f1,f2,f3,f4,f5,f6"
-             "&fields2=f51,f52,f53,f54,f55,f56,f57&klt=101&fqt=0&beg=20250101&end=20261231" % s)
+             "&fields2=f51,f52,f53,f54,f55,f56,f57&klt=101&fqt=0&beg=20100101&end=20261231" % s)
         j = json.loads(get(u, "https://quote.eastmoney.com/"))
         rows = []
         for line in j["data"]["klines"]:
@@ -19,7 +19,7 @@ for k, s in idx.items():
     except Exception as e:
         out["err"][k] = "em:" + repr(e)
         try:
-            u = "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=%s&scale=240&datalen=450" % sina[k]
+            u = "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=%s&scale=240&datalen=4500" % sina[k]
             j = json.loads(get(u, "https://finance.sina.com.cn/"))
             rows = [[x["day"], float(x["open"]), float(x["close"]), float(x["high"]), float(x["low"]), float(x["volume"]), None] for x in j]
             out["data"][k] = {"src": "sina", "cols": ["day", "open", "close", "high", "low", "vol", "amount"], "rows": rows}
