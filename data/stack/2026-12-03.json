@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-03",
+ "gate": {
+  "全A等权5日%": 11.58,
+  "通过": true
+ },
+ "picks": [
+  {
+   "symbol": "sz301660",
+   "name": "粤芯半导",
+   "ind": "次新股",
+   "close": 32.4,
+   "limit_buy": 32.4,
+   "stop": 31.615,
+   "lastzt": 32.26,
+   "ind_rank5": 1.0
+  },
+  {
+   "symbol": "sz002095",
+   "name": "生 意 宝",
+   "ind": "电子信息",
+   "close": 15.36,
+   "limit_buy": 15.36,
+   "stop": 15.004,
+   "lastzt": 15.31,
+   "ind_rank5": 0.98
+  },
+  {
+   "symbol": "sz002289",
+   "name": "宇顺电子",
+   "ind": "电子器件",
+   "close": 30.92,
+   "limit_buy": 30.92,
+   "stop": 30.351,
+   "lastzt": 30.97,
+   "ind_rank5": 0.96
+  }
+ ],
+ "candidates_n": 42,
+ "candidates": [
+  {
+   "symbol": "sz301660",
+   "name": "粤芯半导",
+   "ind": "次新股",
+   "close": 32.4,
+   "limit_buy": 32.4,
+   "stop": 31.615,
+   "lastzt": 32.26,
+   "ind_rank5": 1.0
+  },
+  {
+   "symbol": "sz002095",
+   "name": "生 意 宝",
+   "ind": "电子信息",
+   "close": 15.36,
+   "limit_buy": 15.36,
+   "stop": 15.004,
+   "lastzt": 15.31,
+   "ind_rank5": 0.98
+  },
+  {
+   "symbol": "sz002289",
+   "name": "宇顺电子",
+   "ind": "电子器件",
+   "close": 30.92,
+   "limit_buy": 30.92,
+   "stop": 30.351,
+   "lastzt": 30.97,
+   "ind_rank5": 0.96
+  },
+  {
+   "symbol": "sz002249",
+   "name": "大洋电机",
+   "ind": "电器行业",
+   "close": 6.57,
+   "limit_buy": 6.57,
+   "stop": 6.399,
+   "lastzt": 6.53,
+   "ind_rank5": 0.91
+  },
+  {
+   "symbol": "sz300192",
+   "name": "科德教育",
+   "ind": "化工行业",
+   "close": 18.5,
+   "limit_buy": 18.5,
+   "stop": 18.101,
+   "lastzt": 18.47,
+   "ind_rank5": 0.89
+  },
+  {
+   "symbol": "sh603598",
+   "name": "引力传媒",
+   "ind": "其它行业",
+   "close": 18.5,
+   "limit_buy": 18.5,
+   "stop": 17.875,
+   "lastzt": 18.24,
+   "ind_rank5": 0.82
+  },
+  {
+   "symbol": "sh603901",
+   "name": "永创智能",
+   "ind": "其它行业",
+   "close": 10.17,
+   "limit_buy": 10.17,
+   "stop": 9.82,
+   "lastzt": 10.02,
+   "ind_rank5": 0.82
+  },
+  {
+   "symbol": "sz002611",
+   "name": "东方精工",
+   "ind": "机械行业",
+   "close": 13.35,
+   "limit_buy": 13.35,
+   "stop": 13.103,
+   "lastzt": 13.37,
+   "ind_rank5": 0.8
+  },
+  {
+   "symbol": "sh603699",
+   "name": "纽威股份",
+   "ind": "机械行业",
+   "close": 39.67,
+   "limit_buy": 39.67,
+   "stop": 38.602,
+   "lastzt": 39.39,
+   "ind_rank5": 0.8
+  },
+  {
+   "symbol": "sz002535",
+   "name": "林州重机",
+   "ind": "机械行业",
+   "close": 2.39,
+   "limit_buy": 2.39,
+   "stop": 2.362,
+   "lastzt": 2.41,
+   "ind_rank5": 0.8
+  },
+  {
+   "symbol": "sh600960",
+   "name": "渤海汽车",
+   "ind": "汽车制造",
+   "close": 4.08,
+   "limit_buy": 4.08,
+   "stop": 4.018,
+   "lastzt": 4.1,
+   "ind_rank5": 0.53
+  },
+  {
+   "symbol": "sh603030",
+   "name": "全筑股份",
+   "ind": "建筑建材",
+   "close": 3.48,
+   "limit_buy": 3.48,
+   "stop": 3.41,
+   "lastzt": 3.48,
+   "ind_rank5": 0.49
+  },
+  {
+   "symbol": "sz000571",
+   "name": "新大洲A",
+   "ind": "煤炭行业",
+   "close": 3.99,
+   "limit_buy": 3.99,
+   "stop": 3.91,
+   "lastzt": 3.99,
+   "ind_rank5": 0.36
+  },
+  {
+   "symbol": "sz002614",
+   "name": "奥佳华",
+   "ind": "医疗器械",
+   "close": 6.23,
+   "limit_buy": 6.23,
+   "stop": 6.007,
+   "lastzt": 6.13,
+   "ind_rank5": 0.29
+  },
+  {
+   "symbol": "sh600539",
+   "name": "狮头股份",
+   "ind": "水泥行业",
+   "close": 12.67,
+   "limit_buy": 12.67,
+   "stop": 12.407,
+   "lastzt": 12.66,
+   "ind_rank5": 0.24
+  },
+  {
+   "symbol": "sh600180",
+   "name": "*ST瑞茂",
+   "ind": "交通运输",
+   "close": 0.81,
+   "limit_buy": 0.81,
+   "stop": 0.794,
+   "lastzt": 0.81,
+   "ind_rank5": 0.16
+  },
+  {
+   "symbol": "sh600189",
+   "name": "泉阳泉",
+   "ind": "农林牧渔",
+   "close": 8.89,
+   "limit_buy": 8.89,
+   "stop": 8.693,
+   "lastzt": 8.87,
+   "ind_rank5": 0.11
+  },
+  {
+   "symbol": "sh601083",
+   "name": "锦江航运",
+   "ind": "",
+   "close": 13.9,
+   "limit_buy": 13.9,
+   "stop": 13.651,
+   "lastzt": 13.93,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh601086",
+   "name": "国芳集团",
+   "ind": "",
+   "close": 10.8,
+   "limit_buy": 10.8,
+   "stop": 10.535,
+   "lastzt": 10.75,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh601900",
+   "name": "南方传媒",
+   "ind": "",
+   "close": 14.25,
+   "limit_buy": 14.25,
+   "stop": 13.994,
+   "lastzt": 14.28,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603037",
+   "name": "凯众股份",
+   "ind": "",
+   "close": 10.6,
+   "limit_buy": 10.6,
+   "stop": 10.172,
+   "lastzt": 10.38,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603048",
+   "name": "浙江黎明",
+   "ind": "",
+   "close": 19.38,
+   "limit_buy": 19.38,
+   "stop": 18.542,
+   "lastzt": 18.92,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603151",
+   "name": "邦基科技",
+   "ind": "",
+   "close": 20.0,
+   "limit_buy": 20.0,
+   "stop": 19.737,
+   "lastzt": 20.14,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603266",
+   "name": "天龙股份",
+   "ind": "",
+   "close": 14.94,
+   "limit_buy": 14.94,
+   "stop": 14.455,
+   "lastzt": 14.75,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603337",
+   "name": "杰克科技",
+   "ind": "",
+   "close": 38.38,
+   "limit_buy": 38.38,
+   "stop": 36.975,
+   "lastzt": 37.73,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603895",
+   "name": "天永智能",
+   "ind": "",
+   "close": 25.04,
+   "limit_buy": 25.04,
+   "stop": 24.147,
+   "lastzt": 24.64,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605166",
+   "name": "聚合顺",
+   "ind": "",
+   "close": 7.95,
+   "limit_buy": 7.95,
+   "stop": 7.664,
+   "lastzt": 7.82,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605398",
+   "name": "新炬网络",
+   "ind": "",
+   "close": 23.24,
+   "limit_buy": 23.24,
+   "stop": 22.628,
+   "lastzt": 23.09,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688078",
+   "name": "龙软科技",
+   "ind": "",
+   "close": 29.0,
+   "limit_buy": 29.0,
+   "stop": 28.479,
+   "lastzt": 29.06,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688347",
+   "name": "华虹宏力",
+   "ind": "",
+   "close": 215.59,
+   "limit_buy": 215.59,
+   "stop": 208.152,
+   "lastzt": 212.4,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688376",
+   "name": "美埃科技",
+   "ind": "",
+   "close": 52.28,
+   "limit_buy": 52.28,
+   "stop": 49.745,
+   "lastzt": 50.76,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688686",
+   "name": "奥普特",
+   "ind": "",
+   "close": 155.21,
+   "limit_buy": 155.21,
+   "stop": 150.136,
+   "lastzt": 153.2,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz000975",
+   "name": "山金国际",
+   "ind": "",
+   "close": 23.25,
+   "limit_buy": 23.25,
+   "stop": 22.618,
+   "lastzt": 23.08,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001270",
+   "name": "铖昌科技",
+   "ind": "",
+   "close": 79.3,
+   "limit_buy": 79.3,
+   "stop": 78.4,
+   "lastzt": 80.0,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001309",
+   "name": "德明利",
+   "ind": "",
+   "close": 191.56,
+   "limit_buy": 191.56,
+   "stop": 188.278,
+   "lastzt": 192.12,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001330",
+   "name": "博纳影业",
+   "ind": "",
+   "close": 5.4,
+   "limit_buy": 5.4,
+   "stop": 5.321,
+   "lastzt": 5.43,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002348",
+   "name": "高乐股份",
+   "ind": "",
+   "close": 8.09,
+   "limit_buy": 8.09,
+   "stop": 7.928,
+   "lastzt": 8.09,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002850",
+   "name": "科达利",
+   "ind": "",
+   "close": 153.11,
+   "limit_buy": 153.11,
+   "stop": 149.283,
+   "lastzt": 152.33,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002861",
+   "name": "瀛通通讯",
+   "ind": "",
+   "close": 13.19,
+   "limit_buy": 13.19,
+   "stop": 12.907,
+   "lastzt": 13.17,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002945",
+   "name": "华林证券",
+   "ind": "",
+   "close": 15.36,
+   "limit_buy": 15.36,
+   "stop": 15.053,
+   "lastzt": 15.36,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002975",
+   "name": "博杰股份",
+   "ind": "",
+   "close": 78.22,
+   "limit_buy": 78.22,
+   "stop": 75.411,
+   "lastzt": 76.95,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz301502",
+   "name": "华阳智能",
+   "ind": "",
+   "close": 56.18,
+   "limit_buy": 56.18,
+   "stop": 54.566,
+   "lastzt": 55.68,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}
