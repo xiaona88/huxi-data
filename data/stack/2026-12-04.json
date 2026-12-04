@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-04",
+ "gate": {
+  "全A等权5日%": 7.73,
+  "通过": true
+ },
+ "picks": [
+  {
+   "symbol": "sh603699",
+   "name": "纽威股份",
+   "ind": "机械行业",
+   "close": 39.71,
+   "limit_buy": 39.71,
+   "stop": 38.602,
+   "lastzt": 39.39,
+   "ind_rank5": 0.82
+  }
+ ],
+ "candidates_n": 11,
+ "candidates": [
+  {
+   "symbol": "sh603699",
+   "name": "纽威股份",
+   "ind": "机械行业",
+   "close": 39.71,
+   "limit_buy": 39.71,
+   "stop": 38.602,
+   "lastzt": 39.39,
+   "ind_rank5": 0.82
+  },
+  {
+   "symbol": "sh603166",
+   "name": "福达股份",
+   "ind": "汽车制造",
+   "close": 10.56,
+   "limit_buy": 10.56,
+   "stop": 10.408,
+   "lastzt": 10.62,
+   "ind_rank5": 0.62
+  },
+  {
+   "symbol": "sz000521",
+   "name": "长虹美菱",
+   "ind": "家电行业",
+   "close": 5.02,
+   "limit_buy": 5.02,
+   "stop": 4.645,
+   "lastzt": 4.74,
+   "ind_rank5": 0.6
+  },
+  {
+   "symbol": "sz000888",
+   "name": "峨眉山Ａ",
+   "ind": "酒店旅游",
+   "close": 10.18,
+   "limit_buy": 10.18,
+   "stop": 9.898,
+   "lastzt": 10.1,
+   "ind_rank5": 0.4
+  },
+  {
+   "symbol": "sh600838",
+   "name": "上海九百",
+   "ind": "商业百货",
+   "close": 8.27,
+   "limit_buy": 8.27,
+   "stop": 8.173,
+   "lastzt": 8.34,
+   "ind_rank5": 0.18
+  },
+  {
+   "symbol": "sz002739",
+   "name": "儒意电影",
+   "ind": "传媒娱乐",
+   "close": 10.0,
+   "limit_buy": 10.0,
+   "stop": 9.849,
+   "lastzt": 10.05,
+   "ind_rank5": 0.04
+  },
+  {
+   "symbol": "sh601083",
+   "name": "锦江航运",
+   "ind": "",
+   "close": 13.92,
+   "limit_buy": 13.92,
+   "stop": 13.651,
+   "lastzt": 13.93,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh601900",
+   "name": "南方传媒",
+   "ind": "",
+   "close": 14.24,
+   "limit_buy": 14.24,
+   "stop": 13.994,
+   "lastzt": 14.28,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603213",
+   "name": "镇洋发展",
+   "ind": "",
+   "close": 14.75,
+   "limit_buy": 14.75,
+   "stop": 13.691,
+   "lastzt": 13.97,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605338",
+   "name": "巴比食品",
+   "ind": "",
+   "close": 20.72,
+   "limit_buy": 20.72,
+   "stop": 20.462,
+   "lastzt": 20.88,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz003028",
+   "name": "振邦智能",
+   "ind": "",
+   "close": 22.15,
+   "limit_buy": 22.15,
+   "stop": 21.56,
+   "lastzt": 22.0,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}

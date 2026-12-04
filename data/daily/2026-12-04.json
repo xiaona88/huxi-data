@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-04",
+ "generated_utc": "2026-12-04T07:20:29+00:00",
+ "index": {
+  "上证": {
+   "close": 3618.69,
+   "chg%": -1.24,
+   "5d%": 0.34,
+   "ma5": 3655.636,
+   "ma20": 3605.353,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.12,
+   "data_day": "2026-12-04"
+  },
+  "上证50": {
+   "close": 2822.7,
+   "chg%": -0.34,
+   "5d%": -0.42,
+   "ma5": 2837.358,
+   "ma20": 2789.8605,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.07,
+   "data_day": "2026-12-04"
+  },
+  "沪深300": {
+   "close": 4005.791,
+   "chg%": -1.33,
+   "5d%": -1.41,
+   "ma5": 4067.68,
+   "ma20": 4012.6474,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.09,
+   "data_day": "2026-12-04"
+  },
+  "中证1000": {
+   "close": 6070.002,
+   "chg%": -3.89,
+   "5d%": 1.46,
+   "ma5": 6225.5864,
+   "ma20": 6116.8338,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.19,
+   "data_day": "2026-12-04"
+  },
+  "创业板指": {
+   "close": 2354.088,
+   "chg%": -4.48,
+   "5d%": -3.68,
+   "ma5": 2462.8336,
+   "ma20": 2379.0295,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.17,
+   "data_day": "2026-12-04"
+  },
+  "科创50": {
+   "close": 1361.084,
+   "chg%": -1.6,
+   "5d%": 1.1,
+   "ma5": 1387.1424,
+   "ma20": 1285.6336,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.22,
+   "data_day": "2026-12-04"
+  }
+ },
+ "etf": {
+  "50ETF": {
+   "close": 2.891,
+   "chg%": -0.14,
+   "5d%": -2.4,
+   "ma5": 2.9262,
+   "ma20": 2.8983,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.09,
+   "data_day": "2026-12-04"
+  },
+  "300ETF": {
+   "close": 4.08,
+   "chg%": -1.19,
+   "5d%": -1.97,
+   "ma5": 4.1404,
+   "ma20": 4.0846,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 2.21,
+   "data_day": "2026-12-04"
+  },
+  "500ETF": {
+   "close": 6.445,
+   "chg%": -2.92,
+   "5d%": 0.64,
+   "ma5": 6.5644,
+   "ma20": 6.3887,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.58,
+   "data_day": "2026-12-04"
+  },
+  "科创50ETF": {
+   "close": 1.442,
+   "chg%": -1.17,
+   "5d%": -0.35,
+   "ma5": 1.4656,
+   "ma20": 1.3598,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.08,
+   "data_day": "2026-12-04"
+  },
+  "创业板ETF": {
+   "close": 2.37,
+   "chg%": -4.4,
+   "5d%": -4.09,
+   "ma5": 2.4784,
+   "ma20": 2.3956,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.41,
+   "data_day": "2026-12-04"
+  },
+  "科创半导体588170": {
+   "close": 0.792,
+   "chg%": -1.86,
+   "5d%": 7.17,
+   "ma5": 0.7976,
+   "ma20": 0.7168,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.2,
+   "data_day": "2026-12-04"
+  },
+  "通信515880": {
+   "close": 0.422,
+   "chg%": -6.22,
+   "5d%": 0.24,
+   "ma5": 0.444,
+   "ma20": 0.4103,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.16,
+   "data_day": "2026-12-04"
+  },
+  "影视516620": {
+   "close": 0.852,
+   "chg%": -3.84,
+   "5d%": -5.33,
+   "ma5": 0.898,
+   "ma20": 0.9245,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 0.55,
+   "data_day": "2026-12-04"
+  },
+  "机器人562500": {
+   "close": 0.838,
+   "chg%": -3.12,
+   "5d%": 1.21,
+   "ma5": 0.8648,
+   "ma20": 0.8355,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.28,
+   "data_day": "2026-12-04"
+  },
+  "红利低波512890": {
+   "close": 1.245,
+   "chg%": 0.57,
+   "5d%": -0.16,
+   "ma5": 1.2422,
+   "ma20": 1.25,
+   "above_ma5": true,
+   "above_ma20": false,
+   "vol_ratio20": 0.85,
+   "data_day": "2026-12-04"
+  },
+  "588020(名称待核)": {
+   "close": 0.573,
+   "chg%": -4.66,
+   "5d%": -0.17,
+   "ma5": 0.5968,
+   "ma20": 0.5525,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.23,
+   "data_day": "2026-12-04"
+  },
+  "算力基金158041": {
+   "close": 0.718,
+   "chg%": -5.53,
+   "5d%": -1.1,
+   "ma5": 0.7444,
+   "ma20": 0.6898,
+   "above_ma5": false,
+   "above_ma20": true,
+   "vol_ratio20": 1.74,
+   "data_day": "2026-12-04"
+  }
+ },
+ "etf_alarm": [],
+ "track": {
+  "中际旭创": {
+   "close": 440.0,
+   "chg%": -9.12,
+   "5d%": -14.75,
+   "ma5": 489.148,
+   "ma20": 453.7635,
+   "above_ma5": false,
+   "above_ma20": false,
+   "vol_ratio20": 1.07,
+   "data_day": "2026-12-04"
+  },
+  "美的集团": {
+   "close": 93.56,
+   "chg%": 3.58,
+   "5d%": 0.61,
+   "ma5": 92.15,
+   "ma20": 92.239,
+   "above_ma5": true,
+   "above_ma20": true,
+   "vol_ratio20": 1.4,
+   "data_day": "2026-12-04"
+  },
+  "川投能源": {
+   "close": 18.59,
+   "chg%": 0.76,
+   "5d%": 1.03,
+   "ma5": 18.48,
+   "ma20": 18.3135,
+   "above_ma5": true,
+   "above_ma20": true,
+   "vol_ratio20": 0.69,
+   "data_day": "2026-12-04"
+  },
+  "长江电力": {
+   "close": 31.15,
+   "chg%": 0.48,
+   "5d%": -0.22,
+   "ma5": 31.076,
+   "ma20": 30.806,
+   "above_ma5": true,
+   "above_ma20": true,
+   "vol_ratio20": 1.06,
+   "data_day": "2026-12-04"
+  }
+ },
+ "breadth": {
+  "stocks": 5581,
+  "up": 460,
+  "down": 5095,
+  "flat": 25,
+  "limit_up": 45,
+  "limit_down": 110,
+  "broken_limit": 42,
+  "broken_rate%": 48.3,
+  "amount_yi": 20397
+ },
+ "margin": [
+  {
+   "date": "2026-12-03",
+   "rzye_yi": 22075,
+   "rz_net_buy_yi": 52.1
+  },
+  {
+   "date": "2026-12-02",
+   "rzye_yi": 22023,
+   "rz_net_buy_yi": 152.5
+  },
+  {
+   "date": "2026-12-01",
+   "rzye_yi": 21870,
+   "rz_net_buy_yi": 155.1
+  },
+  {
+   "date": "2026-11-30",
+   "rzye_yi": 21715,
+   "rz_net_buy_yi": 572.6
+  },
+  {
+   "date": "2026-11-27",
+   "rzye_yi": 21143,
+   "rz_net_buy_yi": 86.7
+  },
+  {
+   "date": "2026-11-26",
+   "rzye_yi": 21056,
+   "rz_net_buy_yi": -158.1
+  }
+ ],
+ "sector_fflow": {
+  "银行Ⅱ": {
+   "主力亿": 4.7,
+   "小单亿": -10.2,
+   "中单亿": 5.5,
+   "主力占比%": 1.1
+  },
+  "保险Ⅱ": {
+   "主力亿": -2.1,
+   "小单亿": 1.3,
+   "中单亿": 0.8,
+   "主力占比%": -3.43
+  },
+  "证券Ⅱ": {
+   "主力亿": -8.8,
+   "小单亿": 7.2,
+   "中单亿": 1.6,
+   "主力占比%": -4.43
+  },
+  "半导体": {
+   "主力亿": -43.7,
+   "小单亿": 40.4,
+   "中单亿": 2.9,
+   "主力占比%": -1.43
+  },
+  "通信设备": {
+   "主力亿": -110.6,
+   "小单亿": 79.6,
+   "中单亿": 29.6,
+   "主力占比%": -6.98
+  },
+  "元件": {
+   "主力亿": -92.9,
+   "小单亿": 92.8,
+   "中单亿": -0.5,
+   "主力占比%": -8.41
+  },
+  "软件开发": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  "消费电子": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  "医疗服务": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  "食品饮料": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  "有色金属": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  "文化传媒": {
+   "err": "RemoteDisconnected('Remote end closed connection without response')"
+  }
+ },
+ "board_avg%": {
+  "北交": -5.16,
+  "沪主板": -3.29,
+  "科创": -4.4,
+  "深主板": -3.6,
+  "创业": -4.88
+ },
+ "reconcile": {
+  "frozen_at_bj": "2026-12-04T08:10:46+08:00",
+  "gate": {
+   "盘前": "中性",
+   "实际上涨家数占比%": 8.3,
+   "判定": "不判"
+  },
+  "kc50_open_gap%": 1.8,
+  "open_expectation": "SOXX>+2%：科创大概率高开（历史76%），但开盘后均值-0.17%，不追高开",
+  "etf_ladders": {
+   "科创半导体588170": {
+    "low": 0.789,
+    "high": 0.831,
+    "fills": []
+   },
+   "通信515880": {
+    "low": 0.422,
+    "high": 0.464,
+    "fills": [
+     {
+      "buy": 0.433,
+      "n": 1,
+      "at": "11:25",
+      "sell": null,
+      "pnl%": -2.54,
+      "closed": false
+     }
+    ]
+   },
+   "影视516620": {
+    "low": 0.851,
+    "high": 0.898,
+    "fills": [
+     {
+      "buy": 0.885,
+      "n": 1,
+      "at": "09:35",
+      "sell": null,
+      "pnl%": -3.73,
+      "closed": false
+     }
+    ]
+   },
+   "机器人562500": {
+    "low": 0.836,
+    "high": 0.885,
+    "fills": [
+     {
+      "buy": 0.841,
+      "n": 1,
+      "at": "13:25",
+      "sell": null,
+      "pnl%": -0.36,
+      "closed": false
+     }
+    ]
+   }
+  },
+  "mentions": [
+   {
+    "name": "九阳股份",
+    "symbol": "sz002242",
+    "chg%": -3.76,
+    "board": "深主板",
+    "board_avg%": -3.6,
+    "excess%": -0.16
+   }
+  ]
+ }
+}
