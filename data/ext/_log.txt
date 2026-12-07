@@ -1,0 +1,27 @@
+wrote data/ext/margin.csv 1000 rows
+wrote data/ext/etf_510050.csv 600 rows
+wrote data/ext/etf_510300.csv 600 rows
+etf_510500 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_512100 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_588000 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_159915 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_588170 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_159995 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_515880 ERR RemoteDisconnected('Remote end closed connection without response')
+etf_512480 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_000001 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_399001 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_399006 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_000688 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_000300 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_000016 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_000852 ERR RemoteDisconnected('Remote end closed connection without response')
+idx_932000 ERR RemoteDisconnected('Remote end closed connection without response')
+wrote data/ext/k30_sh000001.csv 1023 rows
+wrote data/ext/k30_sz399006.csv 1023 rows
+wrote data/ext/k30_sh000688.csv 1023 rows
+wrote data/ext/k30_sh000300.csv 1023 rows
+wrote data/ext/k30_sz399001.csv 1023 rows
+wrote data/ext/fflow_sh.csv 121 rows
+wrote data/ext/fflow_sz.csv 121 rows
+done 2026-12-07T22:41:44.872142+08:00
