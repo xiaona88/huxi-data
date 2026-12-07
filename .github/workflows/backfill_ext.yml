@@ -1,0 +1,15 @@
+name: backfill_ext
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backfill_ext:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/backfill_ext.py
+      - run: |
+          git config user.name "backfill-bot"; git config user.email "backfill@users.noreply.github.com"
+          git add data/ext; git commit -m "backfill ext data" || true; git pull --rebase -q || true; git push
