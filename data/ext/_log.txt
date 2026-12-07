@@ -25,3 +25,20 @@ wrote data/ext/k30_sz399001.csv 1023 rows
 wrote data/ext/fflow_sh.csv 121 rows
 wrote data/ext/fflow_sz.csv 121 rows
 done 2026-12-07T22:41:44.872142+08:00
+wrote data/ext/etf_510500.csv 600 rows
+wrote data/ext/etf_512100.csv 600 rows
+wrote data/ext/etf_588000.csv 600 rows
+wrote data/ext/etf_159915.csv 600 rows
+wrote data/ext/etf_588170.csv 406 rows
+wrote data/ext/etf_159995.csv 600 rows
+wrote data/ext/etf_515880.csv 600 rows
+wrote data/ext/etf_512480.csv 600 rows
+wrote data/ext/idx_000001.csv 600 rows
+wrote data/ext/idx_399001.csv 600 rows
+wrote data/ext/idx_399006.csv 600 rows
+wrote data/ext/idx_000688.csv 600 rows
+wrote data/ext/idx_000300.csv 600 rows
+wrote data/ext/idx_000016.csv 600 rows
+wrote data/ext/idx_000852.csv 600 rows
+wrote data/ext/idx_932000.csv 600 rows
+done 2026-12-07T23:17:42.296099+08:00
