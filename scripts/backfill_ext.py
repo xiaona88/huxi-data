@@ -37,6 +37,15 @@ def write_csv(path, header, rows):
     log("wrote", path, len(rows), "rows")
 
 
+ZT_CODE = '# 5) 涨停池/炸板池/跌停池历史（东方财富 push2ex，按日取；接口能给多久的历史不确定，取不到的日期记日志）\nUT = "7eea3edcaed734bea9cbfc24409ed989"\ndays = []\nsrc = f"{OUT}/idx_000001.csv" if os.path.exists(f"{OUT}/idx_000001.csv") else f"{OUT}/etf_510300.csv"\ntry:\n    with open(src, encoding="utf-8") as f:\n        for r in csv.DictReader(f):\n            if r["date"] >= "2025-09-01":\n                days.append(r["date"])\nexcept Exception:\n    days = []\nrows = []\nfor day in days:\n    D = day.replace("-", "")\n    rec = {"date": day}\n    for kind, sort, key in [("getTopicZTPool", "fbt:asc", "zt"), ("getTopicZBPool", "fbt:asc", "zb"), ("getTopicDTPool", "fund:asc", "dt")]:\n        try:\n            j = json.loads(get_fast(f"https://push2ex.eastmoney.com/{kind}?ut={UT}&dpt=wz.ztzt&Pageindex=0&pagesize=500&sort={sort}&date={D}",\n                               ref="https://quote.eastmoney.com/ztb/"))\n            pool = ((j.get("data") or {}).get("pool")) or []\n            rec[key] = pool\n        except Exception as e:\n            rec[key] = None\n            log("ztpool", day, key, "ERR", repr(e)[:120])\n        time.sleep(0.5)\n    zt = rec.get("zt") or []\n    zb = rec.get("zb") or []\n    dt = rec.get("dt") or []\n    lbc = [p.get("lbc") or 0 for p in zt]\n    rows.append([day, len(zt), len(zb), len(dt), max(lbc or [0]), sum(1 for x in lbc if x >= 2),\n                 round(len(zb) / (len(zt) + len(zb)), 3) if zt or zb else ""])\n    os.makedirs(f"{OUT}/ztpool", exist_ok=True)\n    json.dump(rec, open(f"{OUT}/ztpool/{day}.json", "w"), ensure_ascii=False)\nif rows:\n    write_csv(f"{OUT}/ztpool_summary.csv", ["date", "zt", "zb", "dt", "max_lbc", "n_lianban", "zb_rate"], rows)\n\n'
+
+def get_fast(u, ref=None):
+    h = dict(H)
+    if ref:
+        h["Referer"] = ref
+    return urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=10).read().decode("utf-8", "replace")
+
+
 # 1) 融资融券历史（沪深北合计，东方财富 RPTA_RZRQ_LSHJ）
 try:
     if os.path.exists(f"{OUT}/margin.csv"):
@@ -118,41 +127,7 @@ for name, secid in {"fflow_sh": "1.000001", "fflow_sz": "0.399001"}.items():
     except Exception as e:
         log(name, "ERR", repr(e)[:200])
 
-# 5) 涨停池/炸板池/跌停池历史（东方财富 push2ex，按日取；接口能给多久的历史不确定，取不到的日期记日志）
-UT = "7eea3edcaed734bea9cbfc24409ed989"
-days = []
-src = f"{OUT}/idx_000001.csv" if os.path.exists(f"{OUT}/idx_000001.csv") else f"{OUT}/etf_510300.csv"
-try:
-    with open(src, encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if r["date"] >= "2025-09-01":
-                days.append(r["date"])
-except Exception:
-    days = []
-rows = []
-for day in days:
-    D = day.replace("-", "")
-    rec = {"date": day}
-    for kind, sort, key in [("getTopicZTPool", "fbt:asc", "zt"), ("getTopicZBPool", "fbt:asc", "zb"), ("getTopicDTPool", "fund:asc", "dt")]:
-        try:
-            j = json.loads(get(f"https://push2ex.eastmoney.com/{kind}?ut={UT}&dpt=wz.ztzt&Pageindex=0&pagesize=500&sort={sort}&date={D}",
-                               ref="https://quote.eastmoney.com/ztb/"))
-            pool = ((j.get("data") or {}).get("pool")) or []
-            rec[key] = pool
-        except Exception as e:
-            rec[key] = None
-            log("ztpool", day, key, "ERR", repr(e)[:120])
-        time.sleep(0.5)
-    zt = rec.get("zt") or []
-    zb = rec.get("zb") or []
-    dt = rec.get("dt") or []
-    lbc = [p.get("lbc") or 0 for p in zt]
-    rows.append([day, len(zt), len(zb), len(dt), max(lbc or [0]), sum(1 for x in lbc if x >= 2),
-                 round(len(zb) / (len(zt) + len(zb)), 3) if zt or zb else ""])
-    os.makedirs(f"{OUT}/ztpool", exist_ok=True)
-    json.dump(rec, open(f"{OUT}/ztpool/{day}.json", "w"), ensure_ascii=False)
-if rows:
-    write_csv(f"{OUT}/ztpool_summary.csv", ["date", "zt", "zb", "dt", "max_lbc", "n_lianban", "zb_rate"], rows)
-
+if os.environ.get('ZTPOOL')=='1':
+    exec(compile(ZT_CODE,'ztpool','exec'))
 # 北向资金：2024-08起交易所不再公布每日净买入，只有成交额；不补。
 log("done", datetime.datetime.now(BJ).isoformat())
