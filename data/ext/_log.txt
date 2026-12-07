@@ -42,3 +42,5 @@ wrote data/ext/idx_000016.csv 600 rows
 wrote data/ext/idx_000852.csv 600 rows
 wrote data/ext/idx_932000.csv 600 rows
 done 2026-12-07T23:17:42.296099+08:00
+wrote data/ext/ztpool_summary.csv 306 rows
+done 2026-12-07T23:41:03.886556+08:00
