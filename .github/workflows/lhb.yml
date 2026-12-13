@@ -16,8 +16,10 @@ jobs:
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
-      - run: LHB_BUDGET_MIN=80 python3 -u scripts/lhb.py
-      - if: always()
-        run: |
+      - run: |
           git config user.name "lhb-bot"; git config user.email "lhb@users.noreply.github.com"
-          git add data/lhb; git commit -m "lhb $(date -u +%F)" || true; git pull --rebase -q || true; git push
+          for i in 1 2 3 4 5 6 7 8; do   # 每10分钟提交一次，进度看得见，中途断了也不丢
+            LHB_BUDGET_MIN=10 python3 -u scripts/lhb.py | tee /tmp/lhb.log
+            git add data/lhb; git commit -qm "lhb $(date -u +%F) part $i" || true; git pull --rebase -q || true; git push || true
+            grep -q "本次新增天数 0 " /tmp/lhb.log && break
+          done
