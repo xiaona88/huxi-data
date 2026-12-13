@@ -19,7 +19,7 @@ jobs:
       - run: |
           git config user.name "lhb-bot"; git config user.email "lhb@users.noreply.github.com"
           for i in 1 2 3 4 5 6 7 8; do   # 每10分钟提交一次，进度看得见，中途断了也不丢
-            LHB_BUDGET_MIN=10 python3 -u scripts/lhb.py | tee /tmp/lhb.log
+            LHB_BUDGET_MIN=10 python3 -u scripts/lhb.py > /tmp/lhb.log 2>&1 || true; cat /tmp/lhb.log
             git add data/lhb; git commit -qm "lhb $(date -u +%F) part $i" || true; git pull --rebase -q || true; git push || true
-            grep -q "本次新增天数 0 " /tmp/lhb.log && break
+            if grep -q "本次新增天数 0 " /tmp/lhb.log; then break; fi
           done
