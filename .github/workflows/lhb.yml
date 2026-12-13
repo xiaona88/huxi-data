@@ -1,0 +1,23 @@
+name: lhb
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scripts/lhb.py', '.github/workflows/lhb.yml']
+  schedule:
+    - cron: '41 10 * * 1-5'   # 北京 18:41，龙虎榜一般17:30后出齐；同时接着补历史
+permissions:
+  contents: write
+concurrency:
+  group: lhb
+  cancel-in-progress: false
+jobs:
+  lhb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - run: LHB_BUDGET_MIN=80 python3 -u scripts/lhb.py
+      - if: always()
+        run: |
+          git config user.name "lhb-bot"; git config user.email "lhb@users.noreply.github.com"
+          git add data/lhb; git commit -m "lhb $(date -u +%F)" || true; git pull --rebase -q || true; git push
