@@ -59,7 +59,24 @@ try:
     zbp=(zb.get("data") or {}).get("pool") or []
     by=collections.Counter(p.get("hybk") for p in pool).most_common(6)
     out["zt"]={"zt":len(pool),"zb":len(zbp),"by_ind":by,"top_lb":sorted([(p.get("n"),p.get("lbc")) for p in pool],key=lambda x:-(x[1] or 0))[:5]}
+    def _hm(v):
+        v=str(v or "").zfill(6); return v[:2]+":"+v[2:4]
+    out["zt_list"]=[{"c":p.get("c"),"n":p.get("n"),"ind":p.get("hybk"),"fbt":_hm(p.get("fbt")),"lbc":p.get("lbc"),"zbc":p.get("zbc")} for p in pool]
+    out["zb_list"]=[{"c":p.get("c"),"n":p.get("n"),"ind":p.get("hybk"),"fbt":_hm(p.get("fbt"))} for p in zbp]
 except Exception as e: out["notes"].append("涨停池失败:"+repr(e)[:80])
+# 全市场盘中行情（给自动提示用：同细分跟班当前涨幅）
+try:
+    import gzip, csv, io
+    rows=[]
+    for p in range(1,80):
+        a=json.loads(get(f"https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page={p}&num=100&sort=symbol&asc=1&node=hs_a","https://finance.sina.com.cn/","gbk") or "[]")
+        if not a: break
+        rows+= [(r.get("symbol"),r.get("name"),r.get("trade"),r.get("settlement"),r.get("open"),r.get("high"),r.get("low"),r.get("changepercent")) for r in a]
+    buf=io.StringIO(); w=csv.writer(buf); w.writerow(["symbol","name","trade","settlement","open","high","low","changepercent"]); w.writerows(rows)
+    os.makedirs("data/intraday",exist_ok=True)
+    with gzip.open(f"data/intraday/{day}_{hm}_q.csv.gz","wt",encoding="utf-8") as f: f.write(buf.getvalue())
+    out["notes"].append(f"全市场行情 {len(rows)} 只已存")
+except Exception as e: out["notes"].append("全市场行情失败:"+repr(e)[:80])
 q=out["quotes"]
 for x in H:
     s=x["symbol"][2:]; v=q.get(s)
