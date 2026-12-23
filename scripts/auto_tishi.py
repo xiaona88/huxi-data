@@ -4,7 +4,9 @@
   --stance 态度文件（按 ## ★★★★★ / ## ★ 分段，每行 "- 股票 代码｜..."），私有，不放仓库
   行情：live 用 data/intraday/当天最新的 *_q.csv.gz 和 .json（含 zt_list）；night 用 data/snapshot 最新一天 + data/ztpool
 规则（标准 v3）：某细分 10:30 前有涨停 → 看同细分当前涨幅 -3%~+4%、离20日线 ≤+25%、非科创/北交/ST 的票；
-  呼吸哥力推 +3，高手人数，龙哥 +1，同细分≥2只涨停 +2，题材词典细分 +1；他明确不看好的剔除。
+  打分（12-23 改，回放 12-01~12-23 共 16 天）：只按"近5日换手从低到高"排，≥4 位高手提过的扣分；
+  原来的 呼吸哥力推 +3、高手人数、龙哥、细分涨停只数 加分全部去掉——回放里前2名次日比同时买任意一只少 1.7%/3.2%（前/后段）。
+  力推、谁提过只保留作标注。他明确不看好的仍剔除。
   买：现价不超过昨收×1.04；离场：收盘跌破买入价5%；冲高5%以上可先卖一半。
 """
 import argparse, glob, gzip, json, os, re, datetime, collections
@@ -43,13 +45,18 @@ for L in open(a.stance, encoding="utf-8"):
 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d")
 snaps = sorted(glob.glob(f"{D}/snapshot/*.csv.gz"))
 closes = {}
+turn = {}
 for f in snaps[-25:]:
     s = pd.read_csv(f, dtype={"symbol": str})
     for r in s.itertuples():
         closes.setdefault(sym6(r.symbol), []).append(r.trade)
+        turn.setdefault(sym6(r.symbol), []).append(getattr(r, "turnoverratio", None))
 def p20(c, px):
     v = [x for x in closes.get(c, []) if x and x > 0][-20:]
     return None if len(v) < 10 or not px else (px / (sum(v) / len(v)) - 1) * 100
+
+_t5 = pd.Series({c: pd.Series(v[-5:], dtype=float).mean() for c, v in turn.items() if c[0] in "036" and not c.startswith(("688", "689"))}).dropna()
+TR = _t5.rank(pct=True)  # 近5日换手分位，越低越冷
 
 # 东财细分成员（历史涨停/炸板池里出现过的）
 ind = collections.defaultdict(set)
@@ -112,13 +119,12 @@ for g, xs in hot.items():
         st = stance.get(c)
         if st == 1: continue
         p = pool.get(c, {})
-        sc = (3 if st == 5 else 0) + 1.5 * min(len(p.get("gao", [])), 4) + (1 if p.get("long") else 0) \
-             + (2 if len({x['c'] for x in xs}) >= 2 else 0) + (1 if not g.startswith("东财:") else 0) \
-             + 0.3 * min(len({x['c'] for x in xs}), 6) + (1 if a.mode == "night" and any(x.get("d") == lastd for x in xs) else 0)
+        tr = float(TR.get(c, 0.5))
+        sc = 3 * (1 - tr) - (1.5 if len(p.get("gao", [])) >= 4 else 0)
         k = (c)
         if k not in cands or cands[k]["sc"] < sc:
             cands[k] = dict(c=c, n=name, g=g.replace("东财:", ""), lead=lead, pct=pct, px=px, pc=pc, pos=pos, st=st,
-                            gao=p.get("gao", []), long=p.get("long", False), sc=sc,
+                            gao=p.get("gao", []), long=p.get("long", False), sc=sc, tr=tr,
                             cap=round(pc * 1.04, 2) if a.mode == "live" else round(px * 1.04, 2))
 
 C = sorted(cands.values(), key=lambda x: -x["sc"])
@@ -132,13 +138,13 @@ def tag(x):
 L = [f"# {title}", "", f"热细分（{'截至 ' + a.cutoff + ' 的涨停' if a.mode=='live' else '近3个交易日涨停'}）："]
 for g, xs in sorted(hot.items(), key=lambda kv: -len(kv[1]))[:10]:
     L.append(f"- {g.replace('东财:','')}：{'、'.join(sorted({x['n'] for x in xs}))}")
-L += ["", "## 我选的 2 只"]
+L += ["", "## 排在最前的 2 只（纸面观察，不是买入建议；这套触发平均不赚钱，见规则）"]
 for x in C[:2]:
     L.append(f"- **{x['n']} {x['c']}**（{x['g']}；跟 {('、'.join(x['lead'][:3]))}）现 {x['px']} {x['pct']:+.1f}%，离20日线 {('%+.0f%%' % x['pos']) if x['pos'] is not None else '?'}。"
-             f"{tag(x)}。买：不超过 {x['cap']}；离场：收盘跌破买入价 5%；冲高 5% 可先卖一半。")
+             f"近5日换手分位 {x['tr']*100:.0f}%。{tag(x)}。买：不超过 {x['cap']}；离场：收盘跌破买入价 5%；冲高 5% 可先卖一半。")
 L += ["", "## 其余候选（按分数）", "| 票 | 细分/跟谁 | 现价 涨幅 | 离20线 | 谁提过 | 买不超过 |", "|---|---|---|---|---|---|"]
 for x in C[2:25]:
     L.append(f"| {x['n']} {x['c']} | {x['g']}（{'、'.join(x['lead'][:2])}） | {x['px']} {x['pct']:+.1f}% | {('%+.0f%%' % x['pos']) if x['pos'] is not None else '?'} | {tag(x)} | {x['cap']} |")
-L += ["", "规则：同细分 10:30 前有涨停才算触发；跟班当前涨幅 -3%~+4%；离20日线 >+25% 不追；呼吸哥说过不看的剔除；科创、北交、ST 不列（账户买不了或不做）。等级 ①～②，回测 13 天。不是投资建议。"]
+L += ["", "规则：同细分 10:30 前有涨停才算触发；跟班当前涨幅 -3%~+4%；离20日线 >+25% 不追；呼吸哥说过不看的剔除；科创、北交、ST 不列（账户买不了或不做）。排序：近5日换手低的在前，4 位以上高手提过的往后排。等级 ①；回放 16 天，全部跟班次日平均跑输同时段任意一只约 0.4%～0.5%，新排序的前 2 名略好，样本小。不是投资建议。"]
 open(a.out, "w").write("\n".join(L))
 print("\n".join(L))
