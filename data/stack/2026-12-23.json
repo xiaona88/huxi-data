@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-23",
+ "gate": {
+  "全A等权5日%": -2.12,
+  "通过": true
+ },
+ "picks": [
+  {
+   "symbol": "sz002290",
+   "name": "禾盛新材",
+   "ind": "家电行业",
+   "close": 34.72,
+   "limit_buy": 34.72,
+   "stop": 34.153,
+   "lastzt": 34.85,
+   "ind_rank5": 1.0
+  },
+  {
+   "symbol": "sz002749",
+   "name": "国光股份",
+   "ind": "农药化肥",
+   "close": 8.88,
+   "limit_buy": 8.88,
+   "stop": 8.516,
+   "lastzt": 8.69,
+   "ind_rank5": 0.87
+  }
+ ],
+ "candidates_n": 31,
+ "candidates": [
+  {
+   "symbol": "sz002290",
+   "name": "禾盛新材",
+   "ind": "家电行业",
+   "close": 34.72,
+   "limit_buy": 34.72,
+   "stop": 34.153,
+   "lastzt": 34.85,
+   "ind_rank5": 1.0
+  },
+  {
+   "symbol": "sz002749",
+   "name": "国光股份",
+   "ind": "农药化肥",
+   "close": 8.88,
+   "limit_buy": 8.88,
+   "stop": 8.516,
+   "lastzt": 8.69,
+   "ind_rank5": 0.87
+  },
+  {
+   "symbol": "sz002570",
+   "name": "贝因美",
+   "ind": "食品行业",
+   "close": 4.82,
+   "limit_buy": 4.82,
+   "stop": 4.733,
+   "lastzt": 4.83,
+   "ind_rank5": 0.76
+  },
+  {
+   "symbol": "sz300339",
+   "name": "润和软件",
+   "ind": "电子信息",
+   "close": 34.89,
+   "limit_buy": 34.89,
+   "stop": 33.996,
+   "lastzt": 34.69,
+   "ind_rank5": 0.73
+  },
+  {
+   "symbol": "sz000603",
+   "name": "盛达资源",
+   "ind": "有色金属",
+   "close": 26.4,
+   "limit_buy": 26.4,
+   "stop": 25.725,
+   "lastzt": 26.25,
+   "ind_rank5": 0.44
+  },
+  {
+   "symbol": "sz002086",
+   "name": "东方海洋",
+   "ind": "农林牧渔",
+   "close": 6.92,
+   "limit_buy": 6.92,
+   "stop": 6.448,
+   "lastzt": 6.58,
+   "ind_rank5": 0.42
+  },
+  {
+   "symbol": "sz002335",
+   "name": "科华数据",
+   "ind": "电器行业",
+   "close": 22.98,
+   "limit_buy": 22.98,
+   "stop": 22.609,
+   "lastzt": 23.07,
+   "ind_rank5": 0.29
+  },
+  {
+   "symbol": "sh601727",
+   "name": "上海电气",
+   "ind": "发电设备",
+   "close": 6.19,
+   "limit_buy": 6.19,
+   "stop": 6.086,
+   "lastzt": 6.21,
+   "ind_rank5": 0.24
+  },
+  {
+   "symbol": "sz000786",
+   "name": "北新建材",
+   "ind": "建筑建材",
+   "close": 16.12,
+   "limit_buy": 16.12,
+   "stop": 15.915,
+   "lastzt": 16.24,
+   "ind_rank5": 0.2
+  },
+  {
+   "symbol": "sh603001",
+   "name": "奥康国际",
+   "ind": "服装鞋类",
+   "close": 9.55,
+   "limit_buy": 9.55,
+   "stop": 9.153,
+   "lastzt": 9.34,
+   "ind_rank5": 0.13
+  },
+  {
+   "symbol": "sz002612",
+   "name": "朗姿股份",
+   "ind": "服装鞋类",
+   "close": 17.46,
+   "limit_buy": 17.46,
+   "stop": 17.238,
+   "lastzt": 17.59,
+   "ind_rank5": 0.13
+  },
+  {
+   "symbol": "sz002634",
+   "name": "*ST棒杰",
+   "ind": "服装鞋类",
+   "close": 3.33,
+   "limit_buy": 3.33,
+   "stop": 3.224,
+   "lastzt": 3.29,
+   "ind_rank5": 0.13
+  },
+  {
+   "symbol": "sz000823",
+   "name": "超声电子",
+   "ind": "电子器件",
+   "close": 18.52,
+   "limit_buy": 18.52,
+   "stop": 18.14,
+   "lastzt": 18.51,
+   "ind_rank5": 0.04
+  },
+  {
+   "symbol": "sz002104",
+   "name": "恒宝股份",
+   "ind": "电子器件",
+   "close": 11.1,
+   "limit_buy": 11.1,
+   "stop": 10.751,
+   "lastzt": 10.97,
+   "ind_rank5": 0.04
+  },
+  {
+   "symbol": "sh603131",
+   "name": "上海沪工",
+   "ind": "",
+   "close": 12.98,
+   "limit_buy": 12.98,
+   "stop": 12.75,
+   "lastzt": 13.01,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603138",
+   "name": "海量数据",
+   "ind": "",
+   "close": 12.99,
+   "limit_buy": 12.99,
+   "stop": 12.622,
+   "lastzt": 12.88,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603213",
+   "name": "镇洋发展",
+   "ind": "",
+   "close": 14.75,
+   "limit_buy": 14.75,
+   "stop": 13.691,
+   "lastzt": 13.97,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603418",
+   "name": "友升股份",
+   "ind": "",
+   "close": 42.0,
+   "limit_buy": 42.0,
+   "stop": 40.935,
+   "lastzt": 41.77,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603421",
+   "name": "鼎信通讯",
+   "ind": "",
+   "close": 4.98,
+   "limit_buy": 4.98,
+   "stop": 4.92,
+   "lastzt": 5.02,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603528",
+   "name": "多伦科技",
+   "ind": "",
+   "close": 6.26,
+   "limit_buy": 6.26,
+   "stop": 6.076,
+   "lastzt": 6.2,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603595",
+   "name": "东尼电子",
+   "ind": "",
+   "close": 29.14,
+   "limit_buy": 29.14,
+   "stop": 28.675,
+   "lastzt": 29.26,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605222",
+   "name": "起帆电缆",
+   "ind": "",
+   "close": 19.64,
+   "limit_buy": 19.64,
+   "stop": 19.012,
+   "lastzt": 19.4,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605338",
+   "name": "巴比食品",
+   "ind": "",
+   "close": 23.03,
+   "limit_buy": 23.03,
+   "stop": 22.334,
+   "lastzt": 22.79,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688030",
+   "name": "山石网科",
+   "ind": "",
+   "close": 20.49,
+   "limit_buy": 20.49,
+   "stop": 19.992,
+   "lastzt": 20.4,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688200",
+   "name": "华峰测控",
+   "ind": "",
+   "close": 224.81,
+   "limit_buy": 224.81,
+   "stop": 219.079,
+   "lastzt": 223.55,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688629",
+   "name": "华丰科技",
+   "ind": "",
+   "close": 110.47,
+   "limit_buy": 110.47,
+   "stop": 108.78,
+   "lastzt": 111.0,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001221",
+   "name": "悍高集团",
+   "ind": "",
+   "close": 43.17,
+   "limit_buy": 43.17,
+   "stop": 42.003,
+   "lastzt": 42.86,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001266",
+   "name": "宏英智能",
+   "ind": "",
+   "close": 29.37,
+   "limit_buy": 29.37,
+   "stop": 28.871,
+   "lastzt": 29.46,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002816",
+   "name": "*ST和科",
+   "ind": "",
+   "close": 14.24,
+   "limit_buy": 14.24,
+   "stop": 13.73,
+   "lastzt": 14.01,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz300695",
+   "name": "兆丰股份",
+   "ind": "",
+   "close": 67.87,
+   "limit_buy": 67.87,
+   "stop": 67.091,
+   "lastzt": 68.46,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz301000",
+   "name": "肇民科技",
+   "ind": "",
+   "close": 30.42,
+   "limit_buy": 30.42,
+   "stop": 29.87,
+   "lastzt": 30.48,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}
