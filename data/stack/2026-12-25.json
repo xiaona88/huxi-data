@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-25",
+ "gate": {
+  "全A等权5日%": -4.31,
+  "通过": false
+ },
+ "picks": [],
+ "candidates_n": 16,
+ "candidates": [
+  {
+   "symbol": "sz002258",
+   "name": "利尔化学",
+   "ind": "农药化肥",
+   "close": 13.4,
+   "limit_buy": 13.4,
+   "stop": 13.25,
+   "lastzt": 13.52,
+   "ind_rank5": 0.78
+  },
+  {
+   "symbol": "sh600983",
+   "name": "惠而浦",
+   "ind": "家电行业",
+   "close": 10.14,
+   "limit_buy": 10.14,
+   "stop": 9.908,
+   "lastzt": 10.11,
+   "ind_rank5": 0.67
+  },
+  {
+   "symbol": "sz002353",
+   "name": "杰瑞股份",
+   "ind": "机械行业",
+   "close": 70.86,
+   "limit_buy": 70.86,
+   "stop": 69.952,
+   "lastzt": 71.38,
+   "ind_rank5": 0.6
+  },
+  {
+   "symbol": "sz000426",
+   "name": "兴业银锡",
+   "ind": "有色金属",
+   "close": 20.54,
+   "limit_buy": 20.54,
+   "stop": 20.061,
+   "lastzt": 20.47,
+   "ind_rank5": 0.53
+  },
+  {
+   "symbol": "sz002372",
+   "name": "伟星新材",
+   "ind": "建筑建材",
+   "close": 8.81,
+   "limit_buy": 8.81,
+   "stop": 8.477,
+   "lastzt": 8.65,
+   "ind_rank5": 0.49
+  },
+  {
+   "symbol": "sz002612",
+   "name": "朗姿股份",
+   "ind": "服装鞋类",
+   "close": 17.64,
+   "limit_buy": 17.64,
+   "stop": 17.238,
+   "lastzt": 17.59,
+   "ind_rank5": 0.22
+  },
+  {
+   "symbol": "sz002634",
+   "name": "*ST棒杰",
+   "ind": "服装鞋类",
+   "close": 3.36,
+   "limit_buy": 3.36,
+   "stop": 3.224,
+   "lastzt": 3.29,
+   "ind_rank5": 0.22
+  },
+  {
+   "symbol": "sh688809",
+   "name": "强一股份",
+   "ind": "次新股",
+   "close": 261.58,
+   "limit_buy": 261.58,
+   "stop": 253.957,
+   "lastzt": 259.14,
+   "ind_rank5": 0.13
+  },
+  {
+   "symbol": "sh600602",
+   "name": "云赛智联",
+   "ind": "电子器件",
+   "close": 14.19,
+   "limit_buy": 14.19,
+   "stop": 13.985,
+   "lastzt": 14.27,
+   "ind_rank5": 0.04
+  },
+  {
+   "symbol": "sz000668",
+   "name": "荣丰控股",
+   "ind": "房地产",
+   "close": 14.51,
+   "limit_buy": 14.51,
+   "stop": 13.936,
+   "lastzt": 14.22,
+   "ind_rank5": 0.02
+  },
+  {
+   "symbol": "sh603213",
+   "name": "镇洋发展",
+   "ind": "",
+   "close": 14.75,
+   "limit_buy": 14.75,
+   "stop": 13.691,
+   "lastzt": 13.97,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603377",
+   "name": "ST东时",
+   "ind": "",
+   "close": 3.01,
+   "limit_buy": 3.01,
+   "stop": 2.969,
+   "lastzt": 3.03,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603990",
+   "name": "麦迪科技",
+   "ind": "",
+   "close": 20.24,
+   "limit_buy": 20.24,
+   "stop": 19.443,
+   "lastzt": 19.84,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688432",
+   "name": "有研硅",
+   "ind": "",
+   "close": 31.95,
+   "limit_buy": 31.95,
+   "stop": 30.988,
+   "lastzt": 31.62,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz300977",
+   "name": "深圳瑞捷",
+   "ind": "",
+   "close": 20.8,
+   "limit_buy": 20.8,
+   "stop": 20.56,
+   "lastzt": 20.98,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz301311",
+   "name": "昆船智能",
+   "ind": "",
+   "close": 20.4,
+   "limit_buy": 20.4,
+   "stop": 19.796,
+   "lastzt": 20.2,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}
