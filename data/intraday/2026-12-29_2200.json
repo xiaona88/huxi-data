@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-29",
+ "time": "22:00",
+ "quotes": {
+  "000001": {
+   "name": "上证指数",
+   "price": 3562.5017,
+   "pct": 0.25,
+   "high": 3568.8463,
+   "low": 3547.2566,
+   "vol": 400978698.0
+  },
+  "000300": {
+   "name": "沪深300",
+   "price": 3912.0072,
+   "pct": 0.31,
+   "high": 3922.8267,
+   "low": 3897.0811,
+   "vol": 150183287.0
+  },
+  "399006": {
+   "name": "创业板指",
+   "price": 2199.484,
+   "pct": 0.23,
+   "high": 2229.387,
+   "low": 2181.908,
+   "vol": 13145170075.0
+  },
+  "000688": {
+   "name": "科创50",
+   "price": 1216.624,
+   "pct": 0.38,
+   "high": 1239.21,
+   "low": 1208.1694,
+   "vol": 8433088.0
+  },
+  "588000": {
+   "name": "科创50ETF华夏",
+   "price": 1.289,
+   "pct": 0.55,
+   "high": 1.312,
+   "low": 1.279,
+   "vol": 4975001950.0
+  },
+  "588170": {
+   "name": "科创半导体ETF华夏",
+   "price": 0.7,
+   "pct": 0.43,
+   "high": 0.715,
+   "low": 0.693,
+   "vol": 10571036549.0
+  },
+  "159915": {
+   "name": "创业板",
+   "price": 2.215,
+   "pct": 0.05,
+   "high": 2.246,
+   "low": 2.197,
+   "vol": 3118971027.0
+  },
+  "510300": {
+   "name": "沪深300ETF华泰柏瑞",
+   "price": 3.988,
+   "pct": 0.43,
+   "high": 4.002,
+   "low": 3.973,
+   "vol": 1030230464.0
+  },
+  "510050": {
+   "name": "上证50ETF华夏",
+   "price": 2.833,
+   "pct": 0.57,
+   "high": 2.839,
+   "low": 2.82,
+   "vol": 474583167.0
+  },
+  "515880": {
+   "name": "通信ETF国泰",
+   "price": 0.374,
+   "pct": 1.63,
+   "high": 0.381,
+   "low": 0.368,
+   "vol": 4325911498.0
+  },
+  "510500": {
+   "name": "中证500ETF南方",
+   "price": 6.36,
+   "pct": 0.08,
+   "high": 6.399,
+   "low": 6.291,
+   "vol": 236777328.0
+  },
+  "588020": {
+   "name": "科创成长ETF易方达",
+   "price": 0.497,
+   "pct": 1.43,
+   "high": 0.507,
+   "low": 0.491,
+   "vol": 386935769.0
+  },
+  "562500": {
+   "name": "机器人ETF华夏",
+   "price": 0.89,
+   "pct": 0.79,
+   "high": 0.902,
+   "low": 0.876,
+   "vol": 602178789.0
+  },
+  "KOSPI": {
+   "pct": 1.93
+  }
+ },
+ "holdings": [],
+ "zt": {},
+ "notes": [
+  "涨停池失败:URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))",
+  "全市场行情 5584 只已存"
+ ],
+ "broad_vol": {
+  "上证50ETF": {
+   "so_far": 0.66,
+   "projected": 0.66,
+   "elapsed_min": 240
+  },
+  "沪深300ETF": {
+   "so_far": 0.64,
+   "projected": 0.64,
+   "elapsed_min": 240
+  },
+  "中证500ETF": {
+   "so_far": 0.45,
+   "projected": 0.45,
+   "elapsed_min": 240
+  },
+  "科创50ETF": {
+   "so_far": 0.77,
+   "projected": 0.77,
+   "elapsed_min": 240
+  },
+  "创业板ETF": {
+   "so_far": 0.7,
+   "projected": 0.7,
+   "elapsed_min": 240
+  }
+ },
+ "broad_alarm": [],
+ "us_night": {
+  "NVDA": {
+   "src": "nasdaq",
+   "price": 141.95,
+   "pct": 0.07,
+   "time": "Dec 29, 2026 9:00 AM ET",
+   "market_status": "Global Trading Session",
+   "secondary": {
+    "price": 141.85,
+    "pct": 0.01,
+    "time": "Closed at Dec 28, 2026 4:00 PM ET"
+   }
+  },
+  "QQQ": {
+   "src": "nasdaq",
+   "price": 677.249,
+   "pct": -0.21,
+   "time": "Dec 29, 2026 8:59 AM ET",
+   "market_status": "Global Trading Session",
+   "secondary": {
+    "price": 678.67,
+    "pct": -0.32,
+    "time": "Closed at Dec 28, 2026 4:00 PM ET"
+   }
+  },
+  "SOXX": {
+   "src": "nasdaq",
+   "price": 141.26,
+   "pct": -0.95,
+   "time": "Dec 29, 2026 8:59 AM ET",
+   "market_status": "Global Trading Session",
+   "secondary": {
+    "price": 142.61,
+    "pct": 0.6,
+    "time": "Closed at Dec 28, 2026 4:00 PM ET"
+   }
+  }
+ }
+}
