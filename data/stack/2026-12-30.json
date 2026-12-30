@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-30",
+ "gate": {
+  "全A等权5日%": -3.92,
+  "通过": false
+ },
+ "picks": [],
+ "candidates_n": 13,
+ "candidates": [
+  {
+   "symbol": "sz000603",
+   "name": "盛达资源",
+   "ind": "有色金属",
+   "close": 26.42,
+   "limit_buy": 26.42,
+   "stop": 25.725,
+   "lastzt": 26.25,
+   "ind_rank5": 0.76
+  },
+  {
+   "symbol": "sz002372",
+   "name": "伟星新材",
+   "ind": "建筑建材",
+   "close": 8.76,
+   "limit_buy": 8.76,
+   "stop": 8.477,
+   "lastzt": 8.65,
+   "ind_rank5": 0.69
+  },
+  {
+   "symbol": "sz002317",
+   "name": "众生药业",
+   "ind": "生物制药",
+   "close": 22.75,
+   "limit_buy": 22.75,
+   "stop": 21.815,
+   "lastzt": 22.26,
+   "ind_rank5": 0.67
+  },
+  {
+   "symbol": "sz002534",
+   "name": "西子洁能",
+   "ind": "机械行业",
+   "close": 12.62,
+   "limit_buy": 12.62,
+   "stop": 12.397,
+   "lastzt": 12.65,
+   "ind_rank5": 0.49
+  },
+  {
+   "symbol": "sh603185",
+   "name": "弘元绿能",
+   "ind": "",
+   "close": 11.94,
+   "limit_buy": 11.94,
+   "stop": 11.789,
+   "lastzt": 12.03,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603213",
+   "name": "镇洋发展",
+   "ind": "",
+   "close": 14.75,
+   "limit_buy": 14.75,
+   "stop": 13.691,
+   "lastzt": 13.97,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh603990",
+   "name": "麦迪科技",
+   "ind": "",
+   "close": 19.93,
+   "limit_buy": 19.93,
+   "stop": 19.443,
+   "lastzt": 19.84,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605336",
+   "name": "*ST帅电",
+   "ind": "",
+   "close": 9.17,
+   "limit_buy": 9.17,
+   "stop": 8.879,
+   "lastzt": 9.06,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh605366",
+   "name": "宏柏新材",
+   "ind": "",
+   "close": 7.99,
+   "limit_buy": 7.99,
+   "stop": 7.536,
+   "lastzt": 7.69,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sh688069",
+   "name": "德林海",
+   "ind": "",
+   "close": 31.26,
+   "limit_buy": 31.26,
+   "stop": 30.145,
+   "lastzt": 30.76,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001221",
+   "name": "悍高集团",
+   "ind": "",
+   "close": 43.59,
+   "limit_buy": 43.59,
+   "stop": 42.003,
+   "lastzt": 42.86,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz001223",
+   "name": "欧克科技",
+   "ind": "",
+   "close": 35.3,
+   "limit_buy": 35.3,
+   "stop": 34.839,
+   "lastzt": 35.55,
+   "ind_rank5": null
+  },
+  {
+   "symbol": "sz002825",
+   "name": "纳尔股份",
+   "ind": "",
+   "close": 9.23,
+   "limit_buy": 9.23,
+   "stop": 8.84,
+   "lastzt": 9.02,
+   "ind_rank5": null
+  }
+ ],
+ "rules": "明天挂limit_buy，碰到才买；收盘跌破stop就走；冲高+8%先卖一半；最多5个交易日"
+}
